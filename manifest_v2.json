@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "979800721814",
+    "restype": "watchface",
+    "name": "Ax1s-UI 流萤",
+    "description": "本表盘售价3元。\n动态表盘：内置流畅动画，抬腕即可欣赏动态画面。\n独立息屏显示（AOD）：纯黑底色搭配简洁时间与日期显示，兼顾清晰读时与低功耗。\n快捷交互：点击时间或日期区域可快捷跳转对应系统应用。\n双自定义按钮：位于表盘左下方，点击直达，长按可自由编辑功能，支持心率、遥控拍照、时钟、天气、音乐、卡包、压力、倒计时、闹钟、微信、支付宝、待办、睡眠、小爱、日历共 15 项快捷跳转。",
+    "preview": [
+      "media/detail_01_interaction_3x2.webp",
+      "media/detail_02_aod_3x2.webp",
+      "media/detail_03_disclaimer_3x2.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/画板 1 (9).webp",
+    "author": [
+      {
+        "name": "jawnd",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Ax1s-UI 流萤_979800721814.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Ax1s-UI 流萤_979800721814-xmb9p.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
